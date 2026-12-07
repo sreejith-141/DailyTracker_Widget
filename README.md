@@ -19,8 +19,3 @@ A lightweight, native Windows desktop widget for tracking daily habits and one-t
 All tasks, settings, and daily activity history are stored locally in:
 `%LocalAppData%\DailyPulseWidget\data.json` (with automatic `.bak` backup).
 
-## Build from Source
-Requires Windows with .NET Framework 4.x (built-in on Windows 10/11 — no extra SDKs needed):
-```powershell
-powershell -ExecutionPolicy Bypass -File .\build.ps1
-```
